@@ -1,0 +1,7 @@
+{
+  "name": "Vaelix research CI and release",
+  "description": "Lint and test analysis code, build papers, check data checksums; a v* tag publishes PDFs, checksums and build provenance.",
+  "iconName": "vaelix-institute",
+  "categories": ["Python", "TeX", "Research"],
+  "filePatterns": ["pyproject.toml$", "requirements.txt$", ".*\\.tex$", "SHA256SUMS$"]
+}

@@ -4,6 +4,14 @@
 
 <h3 align="center">Measure first.</h3>
 
+<p align="center">
+  <a href="https://github.com/VAELIX-System-s/.github/tree/main/enterprise"><b>Vaelix Enterprise ↗</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://enterprise.vaelix.systems/">enterprise.vaelix.systems</a>
+  &nbsp;·&nbsp;
+  <a href="https://vaelix.systems/">vaelix.systems</a>
+</p>
+
 Vaelix Institute studies sensing, communication and control under measured
 conditions. We publish our questions and methods first, and results only once
 they are published. No results have been published yet.
